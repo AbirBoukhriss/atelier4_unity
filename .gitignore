@@ -1,0 +1,22 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+UserSettings/
+.vs/
+*.csproj
+*.sln
+*.user
+*.unityproj
+
+# Unity cache
+*.pidb
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
